@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CRUD Mensajes</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 600px;
+        margin: 20px auto;
+      }
+      #creator {
+        margin-bottom: 10px;
+      }
+      #messagesContainer div {
+        border: 1px solid #ccc;
+        padding: 4px;
+        margin: 4px 0;
+        cursor: pointer;
+      }
+      #status {
+        margin: 6px 0;
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Mensajes</h1>
+
+    <div id="creator">
+      <input id="messageInput" type="text" placeholder="Escribe tu mensaje..." />
+      <button id="createBtn">Crear</button>
+      <button id="sendBtn">Enviar</button>
+    </div>
+
+    <div id="status"></div>
+
+    <h2>Lista de mensajes</h2>
+    <div id="messagesContainer"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
